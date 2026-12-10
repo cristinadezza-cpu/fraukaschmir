@@ -10,23 +10,209 @@ content:
     path: content/home.json
     format: json
     fields:
+      - { name: meta_title, label: Titel in Google, type: string }
+      - { name: meta_description, label: Beschreibung in Google, type: text }
+      - { name: eyebrow, label: Kleine Zeile über der Überschrift, type: string }
       - { name: headline, label: Große Überschrift oben, type: string }
+      - { name: intro, label: Einleitungstext oben, type: text }
       - { name: hero_image, label: Großes Bild oben, type: image }
       - { name: hero_image_alt, label: Bildbeschreibung (für Blinde und Google), type: string }
       - { name: hero_box_title, label: Kasten auf dem Bild – Überschrift, type: string }
       - { name: hero_box_text, label: Kasten auf dem Bild – Text, type: text }
       - { name: hero_button_text, label: Kasten auf dem Bild – Knopf-Text, type: string }
       - { name: hero_button_link, label: Kasten auf dem Bild – Knopf-Link, type: string }
-      - { name: kids_text, label: Kinder-Bereich – Text (Zeilenumbruch = neue Zeile), type: text }
-      - { name: kids_image, label: Kinder-Bereich – Bild, type: image }
-      - { name: kids_image_alt, label: Kinder-Bereich – Bildbeschreibung, type: string }
+      - { name: offers_title, label: Leistungen – Überschrift, type: string }
+      - name: offers
+        label: Leistungen (Karten)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Überschrift, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: link, label: Link, type: string }
+          - { name: link_text, label: Link-Text, type: string }
+          - { name: image, label: Bild, type: image }
+          - { name: image_alt, label: Bildbeschreibung, type: string }
+      - { name: quality_title, label: Qualität – Überschrift, type: string }
+      - { name: quality_text, label: Qualität – Text (Leerzeile = neuer Absatz), type: text }
+      - { name: quality_image, label: Qualität – Bild, type: image }
+      - { name: quality_image_alt, label: Qualität – Bildbeschreibung, type: string }
+      - { name: faq_title, label: Fragen – Überschrift, type: string }
+      - name: faq
+        label: Häufige Fragen
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Frage, type: string }
+          - { name: a, label: Antwort, type: text }
       - { name: service_title, label: Service-Bereich – Überschrift, type: string }
       - { name: service_text, label: Service-Bereich – Text, type: text }
-      - { name: service_button_text, label: Service-Bereich – Knopf-Text (ruft die Telefonnummer an), type: string }
+      - { name: service_button_text, label: Service-Bereich – Knopf-Text (ruft an), type: string }
       - { name: service_image, label: Service-Bereich – Bild, type: image }
       - { name: service_image_alt, label: Service-Bereich – Bildbeschreibung, type: string }
+      - { name: visit_title, label: Besuch – Überschrift, type: string }
+      - { name: visit_text, label: Besuch – Text, type: text }
+      - { name: visit_image, label: Besuch – Bild, type: image }
+      - { name: visit_image_alt, label: Besuch – Bildbeschreibung, type: string }
+
+  - name: massanfertigung
+    label: Seite „Nach Maß“
+    type: file
+    path: content/massanfertigung.json
+    format: json
+    fields:
       - { name: meta_title, label: Titel in Google, type: string }
       - { name: meta_description, label: Beschreibung in Google, type: text }
+      - { name: eyebrow, label: Kleine Zeile über der Überschrift, type: string }
+      - { name: h1, label: Überschrift, type: string }
+      - { name: intro, label: Einleitungstext, type: text }
+      - { name: price_min, label: Preis ab (nur Zahl, für Google), type: string }
+      - { name: price_max, label: Preis bis (nur Zahl, für Google), type: string }
+      - { name: image, label: Bild oben, type: image }
+      - { name: image_alt, label: Bildbeschreibung, type: string }
+      - name: facts
+        label: Auf einen Blick
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Bezeichnung, type: string }
+          - { name: value, label: Wert, type: string }
+      - { name: steps_title, label: Ablauf – Überschrift, type: string }
+      - name: steps
+        label: Ablauf – Schritte
+        type: object
+        list: true
+        fields:
+          - { name: text, label: Schritt, type: text }
+      - name: sections
+        label: Textabschnitte
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: Überschrift, type: string }
+          - { name: text, label: Text (Leerzeile = neuer Absatz), type: text }
+      - name: gallery
+        label: Bilder neben den Textabschnitten (1. Bild zum 1. Abschnitt usw.)
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Bild, type: image }
+          - { name: image_alt, label: Bildbeschreibung, type: string }
+      - name: faq
+        label: Häufige Fragen
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Frage, type: string }
+          - { name: a, label: Antwort, type: text }
+      - { name: cta_title, label: Kasten unten – Überschrift, type: string }
+      - { name: cta_text, label: Kasten unten – Text, type: text }
+
+  - name: reparatur
+    label: Seite „Reparatur“
+    type: file
+    path: content/reparatur.json
+    format: json
+    fields:
+      - { name: meta_title, label: Titel in Google, type: string }
+      - { name: meta_description, label: Beschreibung in Google, type: text }
+      - { name: eyebrow, label: Kleine Zeile über der Überschrift, type: string }
+      - { name: h1, label: Überschrift, type: string }
+      - { name: intro, label: Einleitungstext, type: text }
+      - { name: price_min, label: Preis ab (nur Zahl, für Google), type: string }
+      - { name: price_max, label: Preis bis (nur Zahl, für Google), type: string }
+      - { name: image, label: Bild oben, type: image }
+      - { name: image_alt, label: Bildbeschreibung, type: string }
+      - name: facts
+        label: Auf einen Blick
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Bezeichnung, type: string }
+          - { name: value, label: Wert, type: string }
+      - { name: steps_title, label: Ablauf – Überschrift, type: string }
+      - name: steps
+        label: Ablauf – Schritte
+        type: object
+        list: true
+        fields:
+          - { name: text, label: Schritt, type: text }
+      - name: sections
+        label: Textabschnitte
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: Überschrift, type: string }
+          - { name: text, label: Text (Leerzeile = neuer Absatz), type: text }
+      - name: gallery
+        label: Bilder neben den Textabschnitten (1. Bild zum 1. Abschnitt usw.)
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Bild, type: image }
+          - { name: image_alt, label: Bildbeschreibung, type: string }
+      - name: faq
+        label: Häufige Fragen
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Frage, type: string }
+          - { name: a, label: Antwort, type: text }
+      - { name: cta_title, label: Kasten unten – Überschrift, type: string }
+      - { name: cta_text, label: Kasten unten – Text, type: text }
+
+  - name: kinder
+    label: Seite „Kinder & Baby“
+    type: file
+    path: content/kinder.json
+    format: json
+    fields:
+      - { name: meta_title, label: Titel in Google, type: string }
+      - { name: meta_description, label: Beschreibung in Google, type: text }
+      - { name: eyebrow, label: Kleine Zeile über der Überschrift, type: string }
+      - { name: h1, label: Überschrift, type: string }
+      - { name: intro, label: Einleitungstext, type: text }
+      - { name: price_min, label: Preis ab (nur Zahl, für Google), type: string }
+      - { name: price_max, label: Preis bis (nur Zahl, für Google), type: string }
+      - { name: image, label: Bild oben, type: image }
+      - { name: image_alt, label: Bildbeschreibung, type: string }
+      - name: facts
+        label: Auf einen Blick
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Bezeichnung, type: string }
+          - { name: value, label: Wert, type: string }
+      - { name: steps_title, label: Ablauf – Überschrift, type: string }
+      - name: steps
+        label: Ablauf – Schritte
+        type: object
+        list: true
+        fields:
+          - { name: text, label: Schritt, type: text }
+      - name: sections
+        label: Textabschnitte
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: Überschrift, type: string }
+          - { name: text, label: Text (Leerzeile = neuer Absatz), type: text }
+      - name: gallery
+        label: Bilder neben den Textabschnitten (1. Bild zum 1. Abschnitt usw.)
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Bild, type: image }
+          - { name: image_alt, label: Bildbeschreibung, type: string }
+      - name: faq
+        label: Häufige Fragen
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Frage, type: string }
+          - { name: a, label: Antwort, type: text }
+      - { name: cta_title, label: Kasten unten – Überschrift, type: string }
+      - { name: cta_text, label: Kasten unten – Text, type: text }
 
   - name: kontakt
     label: Kontakt-Seite
@@ -34,19 +220,18 @@ content:
     path: content/kontakt.json
     format: json
     fields:
-      - { name: title, label: Überschrift, type: string }
-      - { name: mail_title, label: Überschrift E-Mail, type: string }
-      - { name: phone_title, label: Überschrift Telefon, type: string }
-      - { name: visit_title, label: Überschrift Adressen, type: string }
-      - { name: address_1, label: Adresse 1, type: string }
-      - { name: address_2, label: Adresse 2, type: string }
-      - { name: image, label: Bild, type: image }
-      - { name: image_alt, label: Bildbeschreibung, type: string }
       - { name: meta_title, label: Titel in Google, type: string }
       - { name: meta_description, label: Beschreibung in Google, type: text }
+      - { name: title, label: Überschrift, type: string }
+      - { name: intro, label: Einleitungstext, type: text }
+      - { name: visit_title, label: Überschrift Besuch, type: string }
+      - { name: post_title, label: Überschrift Postversand, type: string }
+      - { name: post_text, label: Text Postversand, type: text }
+      - { name: image, label: Bild, type: image }
+      - { name: image_alt, label: Bildbeschreibung, type: string }
 
   - name: site
-    label: Telefon, E-Mail, Social Media, Fußzeile
+    label: Adresse, Öffnungszeiten, Telefon, E-Mail, Fußzeile
     type: file
     path: content/site.json
     format: json
@@ -54,6 +239,19 @@ content:
       - { name: phone_display, label: Telefonnummer (wie sie angezeigt wird), type: string }
       - { name: phone_link, label: Telefonnummer für den Anruf-Knopf (ohne Leerzeichen, mit +49), type: string }
       - { name: email, label: E-Mail, type: string }
+      - { name: street, label: Straße und Hausnummer, type: string }
+      - { name: zip, label: Postleitzahl, type: string }
+      - { name: city, label: Stadt, type: string }
+      - { name: district, label: Bezirk, type: string }
+      - { name: maps_link, label: Link zu Google Maps, type: string }
+      - { name: hours_title, label: Öffnungszeiten – Überschrift (z. B. Winter), type: string }
+      - name: hours
+        label: Öffnungszeiten (Format „12:00 – 18:00 Uhr“ beibehalten, sonst stimmt Google nicht)
+        type: object
+        list: true
+        fields:
+          - { name: days, label: Tage (z. B. Montag – Freitag), type: string }
+          - { name: time, label: Uhrzeit, type: string }
       - { name: instagram, label: Instagram-Link, type: string }
       - { name: facebook, label: Facebook-Link, type: string }
       - { name: copyright, label: Text ganz unten, type: string }
@@ -64,7 +262,9 @@ content:
     path: content/impressum.json
     format: json
     fields:
-      - { name: body, label: Text (## vor einer Zeile = Zwischenüberschrift), type: text }
+      - { name: meta_title, label: Titel, type: string }
+      - { name: title, label: Überschrift, type: string }
+      - { name: body, label: Text (## = Zwischenüberschrift), type: text }
 
   - name: datenschutz
     label: Datenschutzerklärung
@@ -72,4 +272,6 @@ content:
     path: content/datenschutz.json
     format: json
     fields:
-      - { name: body, label: Text (## vor einer Zeile = Zwischenüberschrift), type: text }
+      - { name: meta_title, label: Titel, type: string }
+      - { name: title, label: Überschrift, type: string }
+      - { name: body, label: Text (## = Zwischenüberschrift), type: text }

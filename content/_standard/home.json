@@ -1,0 +1,61 @@
+{
+  "meta_title": "Frau Kaschmir Berlin – Kaschmir nach Maß & Reparatur",
+  "meta_description": "100 % Kaschmir aus eigener Manufaktur in Italien: Pullover nach Maß und in Wunschfarbe, Kinderstrick und Kaschmir-Reparatur in Berlin-Schöneberg. Seit 2002.",
+  "eyebrow": "Zeitlos. Ethisch. Luxus.",
+  "headline": "Italienischer Kaschmir in Berlin-Schöneberg",
+  "intro": "Frau Kaschmir verkauft seit 2002 Strick aus 100 % Kaschmir, gefertigt in der eigenen Manufaktur in Mittelitalien. Im Laden in der Belziger Straße finden Sie Pullover, Ponchos und Kindermode, lassen Stücke nach Maß in Ihrer Wunschfarbe anfertigen oder Ihren Lieblingspullover reparieren.",
+  "hero_image": "/assets/img/kaschmir-rollkragen-grau-2000.webp",
+  "hero_image_alt": "Rollkragen aus grauem Kaschmir, Nahaufnahme",
+  "hero_box_title": "Kaschmir mit Verantwortung",
+  "hero_box_text": "Unser Garn kommt von Cariaggi, einer Spinnerei in Cagli in Italien. Cariaggi nennt als Zertifizierungen unter anderem den Good Cashmere Standard und die Sustainable Fibre Alliance – Standards für Tierwohl und verantwortungsvolle Herstellung.",
+  "hero_button_text": "Mehr über unseren Kaschmir",
+  "hero_button_link": "#qualitaet",
+  "offers_title": "Was Frau Kaschmir für Sie macht",
+  "offers": [
+    {
+      "title": "Kaschmir nach Maß",
+      "text": "Pullover, Cardigan oder Poncho nach Ihren Maßen und in Ihrer Wunschfarbe. Ab 295 €, fertig in etwa vier Wochen.",
+      "link": "/kaschmir-nach-mass/",
+      "link_text": "Zur Maßanfertigung",
+      "image": "/assets/img/kaschmirpullover-nach-mass-lila-600.webp",
+      "image_alt": "Frau im lila Kaschmir-Rollkragenpullover"
+    },
+    {
+      "title": "Kaschmir-Reparatur",
+      "text": "Mottenlöcher und Laufmaschen, auch bei Kaschmir anderer Marken. Ab 5 €, in ein bis zwei Wochen – im Laden oder per Post.",
+      "link": "/kaschmir-reparatur-berlin/",
+      "link_text": "Zur Reparatur",
+      "image": "/assets/img/kaschmir-strick-detail-600.webp",
+      "image_alt": "Bündchen eines weißen Kaschmirpullovers im Detail"
+    },
+    {
+      "title": "Kinder & Baby",
+      "text": "Kinderpullover und Babydecken aus Kaschmir in allen Größen – auf Wunsch schön als Geschenk verpackt.",
+      "link": "/kaschmir-kinder-baby/",
+      "link_text": "Zu Kinder & Baby",
+      "image": "/assets/img/kinder-kaschmirpullover-grau-500.webp",
+      "image_alt": "Junge im grauen Kaschmirpullover mit Zopfmuster"
+    }
+  ],
+  "quality_title": "100 % Kaschmir, gefertigt in Italien",
+  "quality_text": "Jedes Stück bei Frau Kaschmir ist aus 100 % Kaschmir und echt made in Italy. Gestrickt wird in unserer eigenen Manufaktur in Mittelitalien, das Garn stammt von Cariaggi aus Cagli. So wissen wir bei jedem Pullover, woher die Faser kommt und wer ihn gefertigt hat.\n\nFrau Kaschmir gibt es seit 2002. Inhaberin Cristina Dezza berät Sie persönlich im Laden in Schöneberg – zu Farbe, Schnitt und Pflege.",
+  "quality_image": "/assets/img/kaschmir-rollkragen-haende-1000.webp",
+  "quality_image_alt": "Grauer Kaschmir-Rollkragen, Hände halten den Strick",
+  "service_title": "Ihr Lieblingsstück – individuell und nachhaltig",
+  "service_text": "Ob Pullover nach Maß, Ihre Wunschfarbe oder eine Reparatur bei Mottenlöchern: Wir kümmern uns um Ihre Kaschmir-Lieblingsstücke. Rufen Sie uns an, dann nehmen wir uns Zeit für Sie.",
+  "service_button_text": "Jetzt anrufen",
+  "service_image": "/assets/img/kaschmirpullover-rose-rippenstrick-2000.webp",
+  "service_image_alt": "Frau im rosé Kaschmirpullover mit Rippenstrick",
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    { "q": "Sind die Produkte wirklich aus 100 % Kaschmir?", "a": "Ja. Alle Stücke von Frau Kaschmir sind aus 100 % Kaschmir und echt made in Italy, gefertigt in unserer eigenen Manufaktur in Mittelitalien." },
+    { "q": "Muss ich vorher einen Termin machen?", "a": "Zum Stöbern kommen Sie einfach während der Öffnungszeiten vorbei. Für Reparaturen und Maßanfertigungen rufen Sie bitte vorher an, dann haben wir Zeit für Sie." },
+    { "q": "Kann ich Kaschmir zur Reparatur per Post schicken?", "a": "Ja. Schicken Sie das Stück an Frau Kaschmir, Belziger Straße 24, 10823 Berlin. Nach der Reparatur senden wir es per Post an Sie zurück." },
+    { "q": "Wie lange dauert eine Maßanfertigung?", "a": "Etwa vier Wochen von der Bestellung bis zum fertigen Stück. Die Anprobe findet im Laden statt." },
+    { "q": "Verpacken Sie Kaschmir auch als Geschenk?", "a": "Ja, gern. Sagen Sie uns beim Kauf einfach Bescheid." }
+  ],
+  "visit_title": "Besuchen Sie uns in Schöneberg",
+  "visit_text": "Der Laden liegt in der Belziger Straße 24 in Berlin-Schöneberg. Hier können Sie Kaschmir anfassen und anprobieren, Maß nehmen lassen und Reparaturen abgeben.",
+  "visit_image": "/assets/img/cristina-dezza-frau-kaschmir-laden-1400.webp",
+  "visit_image_alt": "Cristina Dezza im Laden von Frau Kaschmir hinter gefalteten Kaschmirpullovern in vielen Farben"
+}
