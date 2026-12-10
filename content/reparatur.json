@@ -1,85 +1,89 @@
 {
-  "meta_title": "Kaschmir-Reparatur in Berlin – Mottenlöcher | Frau Kaschmir",
-  "meta_description": "Kaschmir reparieren lassen in Berlin-Schöneberg: Mottenlöcher und Laufmaschen, auch bei fremden Marken. Ab 5 €, in 1–2 Wochen, im Laden oder per Post.",
-  "eyebrow": "Reparatur",
-  "h1": "Kaschmir-Reparatur in Berlin",
-  "intro": "Frau Kaschmir in Berlin-Schöneberg repariert Mottenlöcher und Laufmaschen in Kaschmir, auch bei Pullovern anderer Marken. Eine Reparatur kostet meist zwischen 5 und 50 €, je nach Aufwand, und dauert ein bis zwei Wochen. Sie bringen das Stück in den Laden oder schicken es per Post.",
+  "meta_title": "Kaschmir-Reparatur Berlin & Post – ab 5 € | Frau Kaschmir",
+  "meta_description": "Kaschmir-Reparatur in Berlin-Schöneberg & deutschlandweit per Post: Mottenlöcher, Laufmaschen in Kaschmir & Feinstrick aller Marken. Meist 5–50 €, 1–2 Wochen.",
+  "eyebrow": "Reparatur im Laden & per Post",
+  "h1": "Kaschmir-Reparatur in Berlin und per Post",
+  "intro": "Die Kaschmir-Reparatur in Berlin bei Frau Kaschmir rettet Pullover, Cardigans, Ponchos und Schals mit Mottenlöchern oder Laufmaschen – auch bei Fremdmarken, Kaschmir-Mischungen und edlem Feinstrick. Eine Reparatur kostet je nach Schaden meist zwischen 5 und 50 € und dauert ein bis zwei Wochen, bei Abgabe in Schöneberg oder per Post aus ganz Deutschland.",
   "price_min": "5",
   "price_max": "100",
   "image": "/assets/img/kaschmir-strick-detail-1200.webp",
-  "image_alt": "Bündchen eines weißen Kaschmirpullovers im Detail",
+  "image_alt": "Feines Strickbündchen eines weißen Kaschmirpullovers nach sorgfältiger Pflege",
   "facts": [
     {
-      "label": "Preis",
-      "value": "meist 5 – 50 €, je nach Aufwand"
+      "label": "Kosten",
+      "value": "meist 5 – 50 €, nach Aufwand"
     },
     {
-      "label": "Dauer",
+      "label": "Bearbeitungszeit",
       "value": "1 – 2 Wochen"
     },
     {
-      "label": "Abgabe",
-      "value": "im Laden oder per Post"
+      "label": "Annahme",
+      "value": "Berlin-Schöneberg & Postversand DE"
     },
     {
-      "label": "Marken",
-      "value": "auch Kaschmir anderer Marken"
+      "label": "Material & Marken",
+      "value": "Kaschmir, Mix & edler Feinstrick aller Marken"
     }
   ],
-  "steps_title": "So läuft die Reparatur im Laden ab",
+  "steps_title": "Ablauf der Kaschmir-Reparatur in drei Schritten",
   "steps": [
     {
-      "text": "Rufen Sie uns vorher an, dann vereinbaren wir einen Termin."
+      "text": "Rufen Sie kurz unter +49 176 32638055 an, um Abgabe im Laden oder den Postversand abzustimmen."
     },
     {
-      "text": "Bringen Sie Ihr Stück in den Laden in der Belziger Straße 24."
+      "text": "Bringen Sie Ihr gewaschenes Stück in die Belziger Straße 24 in Berlin-Schöneberg oder senden Sie das Paket per Post ein."
     },
     {
-      "text": "Nach ein bis zwei Wochen ist es repariert und Sie holen es ab."
+      "text": "Nach ein bis zwei Wochen holen Sie Ihr repariertes Lieblingsstück im Laden ab oder erhalten das Paket bequem zurück."
     }
   ],
   "sections": [
     {
-      "heading": "Was wird repariert?",
-      "text": "Frau Kaschmir repariert Mottenlöcher und Laufmaschen in Pullovern, Cardigans, Schals und anderen Stücken aus Kaschmir. Sie müssen das Stück nicht bei uns gekauft haben: Wir reparieren auch Kaschmir anderer Marken."
+      "heading": "Welche Schäden und Materialien repariert Frau Kaschmir?",
+      "text": "Frau Kaschmir repariert Mottenlöcher, gefallene Maschen, Laufmaschen und offene Stellen an Pullovern, Rollkragen, Strickjacken, Ponchos und Schals. Neben 100 % Kaschmir (Cashmere) nehmen wir auch hochwertige Kaschmir-Mischungen mit Seide oder Wolle sowie feinen Strick aus edlen Naturfasern an – unabhängig davon, von welcher Marke Ihr Kleidungsstück stammt."
     },
     {
-      "heading": "Kaschmir-Reparatur per Post",
-      "text": "Sie wohnen nicht in Berlin oder kommen nicht in den Laden? Schicken Sie Ihr Stück an: Frau Kaschmir, Belziger Straße 24, 10823 Berlin. Legen Sie einen Zettel mit Ihrem Namen, Ihrer Telefonnummer und einer kurzen Beschreibung der Schäden bei. Nach der Reparatur schicken wir es per Post an Sie zurück."
+      "heading": "Was kostet eine Kaschmir-Reparatur im Vergleich zur Kunststopferei?",
+      "text": "Bei Frau Kaschmir liegt eine Reparatur meist zwischen 5 und 50 €, abhängig von Größe und Anzahl der Löcher; sehr aufwendige Schäden können bis etwa 100 € kosten. Während klassische Kunststopfereien oft Mindestpreise ab 42 bis 48 € pro einzelnem Mottenloch ansetzen, bleiben kleine Ausbesserungen bei uns bewusst erschwinglich, damit sich das Erhalten hochwertiger Strickmode immer lohnt."
     },
     {
-      "heading": "Was kostet eine Kaschmir-Reparatur?",
-      "text": "Eine Kaschmir-Reparatur kostet meist zwischen 5 und 50 €. Größere Schäden können auch mehr kosten, etwa 100 €. Der Preis hängt davon ab, was repariert werden muss."
+      "heading": "Kaschmir-Reparatur per Post aus ganz Deutschland",
+      "text": "Kundinnen und Kunden außerhalb Berlins – etwa aus Hamburg, München, Köln, Frankfurt oder dem Berliner Umland – nutzen unseren Einsendeservice per Post. Senden Sie Ihr sauberes Strickstück an Frau Kaschmir, Belziger Straße 24, 10823 Berlin, und legen Sie einen Zettel mit Name, Rückrufnummer, Rücksendeadresse und einer kurzen Beschreibung der Schadstellen bei."
     },
     {
-      "heading": "Wie schütze ich Kaschmir vor Motten?",
-      "text": "Motten mögen getragene Wolle. Waschen oder lüften Sie Kaschmir deshalb, bevor Sie ihn wegräumen, und bewahren Sie ihn gefaltet in geschlossenen Beuteln oder Boxen auf. Zedernholz oder Lavendel im Schrank helfen zusätzlich."
+      "heading": "Erste Hilfe bei Mottenloch oder Laufmasche vor der Abgabe",
+      "text": "Bei einem frischen Mottenloch empfiehlt Frau Kaschmir, den Pullover vor dem Einpacken einige Tage in einem verschlossenen Beutel ins Gefrierfach zu legen und nicht an losen Fäden zu ziehen. Wer den eigenen Schaden vorab prüfen möchte, nutzt unseren interaktiven Reparatur-Check auf der Seite für Strickpullover-Reparatur."
     }
   ],
   "gallery": [
     {
       "image": "/assets/img/kaschmir-kapuze-grau-1000.webp",
-      "image_alt": "Grauer Kaschmirpullover mit Kapuze, Hände am Strick"
+      "image_alt": "Grauer Kaschmirpullover mit feinem Maschenbild in den Händen"
+    },
+    {
+      "image": "/assets/img/kaschmir-rollkragen-haende-1000.webp",
+      "image_alt": "Detailaufnahme von dichtem italienischem Kaschmirstrick"
     }
   ],
   "faq": [
     {
-      "q": "Reparieren Sie auch Kaschmir von anderen Marken?",
-      "a": "Ja. Frau Kaschmir repariert auch Kaschmir, den Sie woanders gekauft haben."
+      "q": "Reparieren Sie auch Kaschmir und Feinstrick anderer Marken?",
+      "a": "Frau Kaschmir repariert Strickstücke aller Marken – sowohl reinen Kaschmir als auch Kaschmir-Seide-Mischungen und anderen hochwertigen Feinstrick."
     },
     {
-      "q": "Brauche ich einen Termin?",
-      "a": "Ja, rufen Sie bitte vorher an. Dann vereinbaren wir einen Termin und haben Zeit für Ihr Stück."
+      "q": "Was kostet das Reparieren eines einzelnen Mottenlochs?",
+      "a": "Kleine Reparaturen starten ab 5 € und liegen in den meisten Fällen zwischen 5 und 50 €, je nach Maschenfeinheit, Stelle und Anzahl der Löcher."
     },
     {
-      "q": "Wie lange dauert eine Reparatur?",
-      "a": "In der Regel ein bis zwei Wochen."
+      "q": "Wie lange dauert die Reparatur im Laden oder per Post?",
+      "a": "Die Bearbeitungszeit beträgt im Berliner Atelier in der Regel ein bis zwei Wochen; beim Postversand kommt lediglich die Paketlaufzeit hinzu."
     },
     {
-      "q": "Kann ich mein Stück per Post schicken?",
-      "a": "Ja. Schicken Sie es an Frau Kaschmir, Belziger Straße 24, 10823 Berlin. Nach der Reparatur senden wir es per Post zurück."
+      "q": "Soll ich das Kleidungsstück vor der Reparatur waschen?",
+      "a": "Bitte geben oder senden Sie Kleidungsstücke sauber und trocken ein. Bei akutem Mottenverdacht schützt ein mehrtägiges Einfrieren im Beutel vor weiteren Schäden auf dem Transportweg."
     }
   ],
-  "cta_title": "Mottenloch im Lieblingspullover?",
-  "cta_text": "Rufen Sie uns an. Wir sagen Ihnen, wie es weitergeht."
+  "cta_title": "Mottenloch oder Laufmasche im Lieblingspullover?",
+  "cta_text": "Rufen Sie Cristina Dezza kurz an – wir sagen Ihnen sofort, wie wir Ihr Stück im Berliner Laden oder per Post retten."
 }

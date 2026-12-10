@@ -1,0 +1,72 @@
+{
+  "meta_title": "Frau Kaschmir Berlin – Italian Cashmere, Custom & Repair",
+  "meta_description": "Frau Kaschmir in Berlin-Schöneberg: 100% Italian Cariaggi cashmere boutique, custom-made knitwear from €295, and cashmere & fine knitwear repair from €5.",
+  "eyebrow": "Timeless. Ethical. Luxury.",
+  "headline": "Frau Kaschmir Berlin – 100% Italian Cashmere",
+  "intro": "Frau Kaschmir in Berlin-Schöneberg has crafted timeless knitwear from 100% Italian cashmere since 2002, knitted in our own workshop in Central Italy. At our boutique on Belziger Straße 24, you can shop ready-to-wear sweaters, cardigans, ponchos, scarves, and baby knitwear, order custom-made pieces in your chosen color, or bring cashmere and fine knitwear of any brand for repair.",
+  "hero_image": "/assets/img/kaschmir-rollkragen-grau-2000.webp",
+  "hero_image_alt": "Grey 100 percent Italian cashmere turtleneck sweater at Frau Kaschmir Berlin",
+  "hero_box_title": "Responsible Cariaggi Cashmere",
+  "hero_box_text": "Our yarn comes from Lanificio Cariaggi in Cagli, Italy. Cariaggi works with recognized animal-welfare and traceability initiatives including the Good Cashmere Standard and the Sustainable Fibre Alliance.",
+  "hero_button_text": "Explore our Berlin boutique",
+  "hero_button_link": "/en/cashmere-shop-berlin/",
+  "offers_title": "What Frau Kaschmir offers in Berlin",
+  "offers": [
+    {
+      "title": "Cashmere Shop Berlin",
+      "text": "Ready-to-wear sweaters, turtlenecks, cardigans, ponchos, scarves, and baby blankets in 100% Italian cashmere at our Schöneberg store.",
+      "link": "/en/cashmere-shop-berlin/",
+      "link_text": "View boutique collection",
+      "image": "/assets/img/kaschmir-cardigan-lila-600.webp",
+      "image_alt": "Long lilac Italian cashmere cardigan at Frau Kaschmir Berlin"
+    },
+    {
+      "title": "Custom Cashmere",
+      "text": "Sweaters, cardigans, ponchos, or scarves knitted to your measurements and favorite color in Central Italy. From €295, ready in about four weeks.",
+      "link": "/en/custom-cashmere-berlin/",
+      "link_text": "Explore custom knitwear",
+      "image": "/assets/img/kaschmirpullover-nach-mass-lila-600.webp",
+      "image_alt": "Made-to-measure lilac cashmere turtleneck sweater"
+    },
+    {
+      "title": "Cashmere & Knitwear Repair",
+      "text": "Moth holes and dropped stitches mended by hand in cashmere, blends, and fine knitwear of any brand. Typically €5–€50, ready in 1–2 weeks.",
+      "link": "/en/cashmere-repair-berlin/",
+      "link_text": "Repair service & estimator",
+      "image": "/assets/img/kaschmir-strick-detail-600.webp",
+      "image_alt": "Close-up of fine white cashmere rib-knit cuff"
+    }
+  ],
+  "quality_title": "100% Italian Cashmere from Our Own Workshop",
+  "quality_text": "Every garment by Frau Kaschmir is made of 100% pure cashmere in our own knitting workshop in Central Italy, using long-staple yarn spun by Cariaggi in Cagli. Controlling both yarn origin and knitting allows us to offer enduring luxury quality without designer-label markups.\n\nFounded in 2002, Frau Kaschmir is run personally by owner Cristina Dezza in Berlin-Schöneberg, offering advice in German, English, and Italian on fit, color, care, and restoration.",
+  "quality_image": "/assets/img/kaschmir-rollkragen-haende-1000.webp",
+  "quality_image_alt": "Hands holding soft grey Italian cashmere knitwear",
+  "service_title": "Made to Last – Custom Knitwear & Moth-Hole Repair",
+  "service_text": "Fine knitwear deserves to be worn for decades. Whether you are looking for a bespoke sweater in your exact sleeve length or want to rescue a favorite sweater with moth holes, give us a quick call.",
+  "service_button_text": "Call Cristina Dezza",
+  "service_image": "/assets/img/kaschmirpullover-rose-rippenstrick-2000.webp",
+  "service_image_alt": "Woman wearing a rose-pink rib-knit cashmere sweater",
+  "faq_title": "Frequently Asked Questions",
+  "faq": [
+    {
+      "q": "Are all Frau Kaschmir garments made of 100% pure cashmere?",
+      "a": "All garments under the Frau Kaschmir label are knitted in Central Italy from 100% pure Cariaggi cashmere yarn."
+    },
+    {
+      "q": "Do you repair cashmere and fine knitwear from other brands?",
+      "a": "Frau Kaschmir repairs pure cashmere, cashmere blends (such as cashmere-silk or cashmere-wool), and fine luxury knitwear of any brand, dropped off in Berlin or sent by post across Germany."
+    },
+    {
+      "q": "Do I need an appointment to visit the Berlin store?",
+      "a": "Walk-ins are welcome during opening hours for browsing ready-to-wear knitwear and gifts. For custom measurements and repair drop-offs, please call +49 176 32638055 beforehand."
+    },
+    {
+      "q": "Can I speak English or Italian at the shop?",
+      "a": "Owner Cristina Dezza personally advises customers in German, Italian, and English at Belziger Straße 24 in Berlin-Schöneberg."
+    }
+  ],
+  "visit_title": "Visit Our Boutique in Berlin-Schöneberg",
+  "visit_text": "Frau Kaschmir is located at Belziger Straße 24 in 10823 Berlin-Schöneberg – easily reached within minutes from Charlottenburg, Wilmersdorf, Zehlendorf, Kreuzberg, and Mitte via U7 Eisenacher Straße or S1 Julius-Leber-Brücke.",
+  "visit_image": "/assets/img/cristina-dezza-frau-kaschmir-laden-1400.webp",
+  "visit_image_alt": "Cristina Dezza inside the Frau Kaschmir boutique in Berlin-Schöneberg surrounded by folded colorful cashmere sweaters"
+}
