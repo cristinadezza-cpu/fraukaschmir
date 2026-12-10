@@ -30,6 +30,7 @@ const abs = (u) => (u.startsWith('http') ? u : ORIGIN + u);
 const site = read('site');
 const home = read('home');
 const kontakt = read('kontakt');
+const enKontakt = read('en_kontakt');
 const impressum = read('impressum');
 const datenschutz = read('datenschutz');
 const enHome = read('en_home');
@@ -61,6 +62,7 @@ const HREFLANG_PAIRS = [
   { de: '/kaschmir-boutique-berlin/', en: '/en/cashmere-shop-berlin/' },
   { de: '/kaschmir-nach-mass/', en: '/en/custom-cashmere-berlin/' },
   { de: '/kaschmir-reparatur-berlin/', en: '/en/cashmere-repair-berlin/' },
+  { de: '/kontakt/', en: '/en/contact/' },
 ];
 
 function hreflangPairFor(path) {
@@ -279,7 +281,7 @@ function layout({ path, title, description, active, body, robots, schema = [], l
   if (isEn) {
     navHtml = [
       ...SERVICES_EN.map((s) => navLink(s.path, s.nav, s.key)),
-      navLink('/kontakt/', 'Contact', 'kontakt'),
+      navLink('/en/contact/', 'Contact', 'en_kontakt'),
     ].join('\n      ');
   } else {
     const moreActive = SERVICES_MORE.some((s) => s.key === active);
@@ -315,8 +317,8 @@ function layout({ path, title, description, active, body, robots, schema = [], l
     ? [
         `<li><a href="/en/">Home (EN)</a></li>`,
         ...SERVICES_EN.map((s) => `<li><a href="${s.path}">${esc(s.data.h1)}</a></li>`),
-        `<li><a href="/">Deutsche Startseite</a></li>`,
-        `<li><a href="/kontakt/">Contact &amp; Opening Hours</a></li>`,
+        `<li><a href="/en/contact/">Contact &amp; Opening Hours</a></li>`,
+        `<li><a href="/">Deutsche Version</a></li>`,
       ].join('\n        ')
     : [
         `<li><a href="/">Startseite</a></li>`,
@@ -552,7 +554,7 @@ function servicePage(s, allPool, lang = 'de') {
     <p class="intro">${esc(d.intro)}</p>
     <div class="btns">
       ${phoneBtn((isEn ? 'Call: ' : 'Anrufen: ') + site.phone_display, 'btn', lang)}
-      <a class="btn btn-ghost" href="/kontakt/">${isEn ? 'Store & Opening Hours' : 'Anfahrt & Öffnungszeiten'}</a>
+      <a class="btn btn-ghost" href="${isEn ? '/en/contact/' : '/kontakt/'}">${isEn ? 'Store & Opening Hours' : 'Anfahrt & Öffnungszeiten'}</a>
     </div>
   </div>
   ${img(d.image, d.image_alt, { priority: true, lazy: false, sizes: '(max-width: 900px) 100vw, 45vw', cls: 'page-hero-img' })}
@@ -628,6 +630,27 @@ ${visitBlock(kontakt.visit_title, '', kontakt.image, kontakt.image_alt)}
   });
 }
 
+function enKontaktPage() {
+  const body = `
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">${esc(enKontakt.title)}</span></nav>
+<section class="contact-head">
+  <h1>${esc(enKontakt.title)}</h1>
+  <p class="intro">${esc(enKontakt.intro)}</p>
+</section>
+${visitBlock(enKontakt.visit_title, '', enKontakt.image, enKontakt.image_alt, 'h2', 'en')}
+<section class="text-block narrow">
+  <div>
+    <h2>${esc(enKontakt.post_title)}</h2>
+    <p>${esc(enKontakt.post_text)}</p>
+    <p><a href="/en/cashmere-repair-berlin/">Cashmere &amp; Knitwear Repair &amp; Estimator <span aria-hidden="true">→</span></a> · <a href="/en/custom-cashmere-berlin/">Custom Cashmere Made to Measure <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>`;
+  return layout({
+    path: '/en/contact/', title: enKontakt.meta_title, description: enKontakt.meta_description, active: 'en_kontakt', body, lang: 'en',
+    schema: [crumbSchema([{ name: 'Home', path: '/en/' }, { name: enKontakt.title, path: '/en/contact/' }])],
+  });
+}
+
 function legalPage(path, data) {
   const html = data.body
     .split(/\n{2,}/)
@@ -664,6 +687,7 @@ write('/datenschutz/', legalPage('/datenschutz/', datenschutz));
 // EN Pages
 write('/en/', renderHomePage(enHome, 'en'));
 for (const s of SERVICES_EN) write(s.path, servicePage(s, SERVICES_EN, 'en'));
+write('/en/contact/', enKontaktPage());
 
 writeFileSync(
   'dist/404.html',
@@ -677,6 +701,7 @@ const urls = [
   '/kontakt/',
   '/en/',
   ...SERVICES_EN.map((s) => s.path),
+  '/en/contact/',
 ];
 
 function sitemapEntry(u) {
