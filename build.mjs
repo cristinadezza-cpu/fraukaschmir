@@ -34,6 +34,8 @@ const enKontakt = read('en_kontakt');
 const impressum = read('impressum');
 const datenschutz = read('datenschutz');
 const enHome = read('en_home');
+const presse = read('presse');
+const ueber = read('ueber-uns');
 
 const SERVICES_PRIMARY = [
   { key: 'boutique', path: '/kaschmir-boutique-berlin/', enPath: '/en/cashmere-shop-berlin/', nav: 'Boutique', data: read('boutique'), type: 'Kaschmir-Boutique & Strickkollektion', areaAllDe: false },
@@ -284,8 +286,8 @@ function layout({ path, title, description, active, body, robots, schema = [], l
       navLink('/en/contact/', 'Contact', 'en_kontakt'),
     ].join('\n      ');
   } else {
-    const moreActive = SERVICES_MORE.some((s) => s.key === active);
-    const dropItems = SERVICES_MORE.map((s) => navLink(s.path, s.nav, s.key)).join('\n          ');
+    const moreActive = active === 'ueber' || SERVICES_MORE.some((s) => s.key === active);
+    const dropItems = [navLink('/ueber-uns/', 'Über uns & Geschichte', 'ueber'), ...SERVICES_MORE.map((s) => navLink(s.path, s.nav, s.key))].join('\n          ');
     navHtml = [
       ...SERVICES_PRIMARY.map((s) => navLink(s.path, s.nav, s.key)),
       `<div class="nav-drop">
@@ -322,6 +324,7 @@ function layout({ path, title, description, active, body, robots, schema = [], l
       ].join('\n        ')
     : [
         `<li><a href="/">Startseite</a></li>`,
+        `<li><a href="/ueber-uns/">Über uns &amp; Geschichte</a></li>`,
         ...SERVICES_DE.map((s) => `<li><a href="${s.path}">${esc(s.data.h1)}</a></li>`),
         `<li><a href="/kontakt/">Kontakt &amp; Öffnungszeiten</a></li>`,
         `<li><a href="/en/">English Overview</a></li>`,
@@ -465,6 +468,95 @@ function visitBlock(title, text, image, alt, headingTag = 'h2', lang = 'de') {
 </section>`;
 }
 
+// Zeitungsausschnitt: Presse-Hinweis im Zeitungsstil, Klick führt zum Originalartikel
+function clippingBlock(image, alt) {
+  const p = presse;
+  return `<section class="clipping" aria-label="Presse">
+  <article class="clip">
+    <header class="clip-mast"><span>${esc(p.kicker)} · ${esc(p.magazine)}</span><span>${esc(p.issue)}</span></header>
+    ${img(image || p.image, alt || p.image_alt, { sizes: '(max-width: 700px) 100vw, 220px', cls: 'clip-img' })}
+    <div class="clip-body">
+      <p class="clip-section">${esc(p.section)}</p>
+      <h3><a class="clip-link" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.headline)}</a></h3>
+      <p class="clip-teaser">${esc(p.teaser)}</p>
+      <p class="clip-more">${esc(p.link_text)} <span aria-hidden="true">↗</span></p>
+    </div>
+  </article>
+</section>`;
+}
+
+function ueberUnsPage() {
+  const d = ueber;
+  const path = '/ueber-uns/';
+  const sections = d.sections.map((sec, i) => {
+    const has = !!(sec.image && sec.image.trim());
+    return `<section class="text-block about-block${has ? ' with-img' : ' about-note'}">
+    <div>
+      <h2>${esc(sec.heading)}</h2>
+      ${paras(sec.text)}
+    </div>
+    ${has ? img(sec.image, sec.image_alt, { sizes: '(max-width: 900px) 100vw, 40vw', cls: 'block-img' }) : ''}
+  </section>`;
+  }).join('\n');
+  const body = `
+<nav class="crumbs" aria-label="Brotkrumen"><a href="/">Startseite</a> <span aria-hidden="true">›</span> <span aria-current="page">Über uns &amp; Geschichte</span></nav>
+<section class="page-hero">
+  <div class="page-hero-text">
+    <p class="eyebrow">${esc(d.eyebrow)}</p>
+    <h1>${esc(d.h1)}</h1>
+    <p class="intro">${esc(d.intro)}</p>
+    <div class="btns">
+      ${phoneBtn('Anrufen: ' + site.phone_display, 'btn')}
+      <a class="btn btn-ghost" href="/kontakt/">Anfahrt &amp; Öffnungszeiten</a>
+    </div>
+  </div>
+  ${img(d.image, d.image_alt, { priority: true, lazy: false, sizes: '(max-width: 900px) 100vw, 45vw', cls: 'page-hero-img' })}
+</section>
+<section class="facts" aria-label="Auf einen Blick">
+  <dl>
+  ${d.facts.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('\n  ')}
+  </dl>
+</section>
+${sections}
+${clippingBlock('/assets/img/cristina-dezza-hellblau-pullover-1200.webp', 'Cristina Dezza mit hellblauem Kaschmirpullover, porträtiert im Magazin meinKiez Schöneberg')}
+${faqBlock(d.faq_title, d.faq)}
+${visitBlock(d.visit_title, d.visit_text, d.visit_image, d.visit_image_alt, 'h2')}
+<section class="cta">
+  <h2>${esc(d.cta_title)}</h2>
+  <p>${esc(d.cta_text)}</p>
+  <div class="btns center">
+    ${phoneBtn('Anrufen: ' + site.phone_display, 'btn')}
+    <a class="btn btn-ghost" href="mailto:${esc(site.email)}">E-Mail schreiben</a>
+  </div>
+</section>
+<section class="more-links">
+  <h2>Mehr von Frau Kaschmir</h2>
+  <ul>
+    ${SERVICES_PRIMARY.map((o) => `<li><a href="${o.path}">${esc(o.data.h1)}</a></li>`).join('\n    ')}
+    <li><a href="/kaschmir-pflege-waschen/">${esc(read('pflege').h1)}</a></li>
+    <li><a href="/">Startseite</a></li>
+  </ul>
+</section>`;
+  const about = {
+    '@type': 'AboutPage',
+    '@id': `${ORIGIN}${path}#about`,
+    url: ORIGIN + path,
+    name: d.h1,
+    about: { '@id': STORE_ID },
+    mentions: {
+      '@type': 'NewsArticle',
+      headline: presse.headline,
+      url: presse.link,
+      about: { '@type': 'Person', name: 'Maria Cristina Dezza' },
+      publisher: { '@type': 'Organization', name: 'meinKiez', url: 'https://www.mein-kiez.de' },
+    },
+  };
+  return layout({
+    path, title: d.meta_title, description: d.meta_description, active: 'ueber', body,
+    schema: [about, faqSchema(d.faq), crumbSchema([{ name: 'Startseite', path: '/' }, { name: 'Über uns & Geschichte', path }])],
+  });
+}
+
 function renderHomePage(d, lang = 'de') {
   const isEn = lang === 'en';
   const path = isEn ? '/en/' : '/';
@@ -515,6 +607,16 @@ function renderHomePage(d, lang = 'de') {
     ${paras(d.quality_text)}
   </div>
 </section>
+${isEn ? '' : `<section class="quality story" id="geschichte">
+  <div class="quality-text">
+    <p class="eyebrow">Über uns</p>
+    <h2>${esc(d.story_title)}</h2>
+    <p>${esc(d.story_text)}</p>
+    <a class="btn" href="${esc(d.story_button_link)}">${esc(d.story_button_text)}</a>
+  </div>
+  ${img(d.story_image, d.story_image_alt, { sizes: '(max-width: 900px) 100vw, 50vw', cls: 'quality-img story-img' })}
+</section>
+${clippingBlock()}`}
 ${faqBlock(d.faq_title, d.faq)}
 <section class="band band-service">
   ${img(d.service_image, d.service_image_alt, { w: 2000, h: 1333 })}
@@ -680,6 +782,7 @@ if (existsSync('assets/favicon.ico')) cpSync('assets/favicon.ico', 'dist/favicon
 // DE Pages
 write('/', renderHomePage(home, 'de'));
 for (const s of SERVICES_DE) write(s.path, servicePage(s, SERVICES_DE, 'de'));
+write('/ueber-uns/', ueberUnsPage());
 write('/kontakt/', kontaktPage());
 write('/impressum/', legalPage('/impressum/', impressum));
 write('/datenschutz/', legalPage('/datenschutz/', datenschutz));
@@ -698,6 +801,7 @@ writeFileSync(
 const urls = [
   '/',
   ...SERVICES_DE.map((s) => s.path),
+  '/ueber-uns/',
   '/kontakt/',
   '/en/',
   ...SERVICES_EN.map((s) => s.path),
