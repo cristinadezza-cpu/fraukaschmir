@@ -47,6 +47,7 @@ const SERVICES_PRIMARY = [
 const SERVICES_MORE = [
   { key: 'strickreparatur', path: '/strickpullover-reparatur-mottenloch/', nav: 'Strickreparatur & Mottenloch-Check', data: read('strickreparatur'), type: 'Strickpullover- und Feinstrick-Reparatur', areaAllDe: true },
   { key: 'cariaggi', path: '/cariaggi-kaschmir/', nav: 'Cariaggi-Kaschmir (Garn & Herkunft)', data: read('cariaggi'), type: 'Italienischer Cariaggi-Kaschmir', areaAllDe: true },
+  { key: 'vicolo', path: '/vicolo-fiorito/', nav: 'Vicolo Fiorito (Label)', data: read('vicolo-fiorito'), type: 'Cashmere-Strickmode des Labels Vicolo Fiorito', areaAllDe: false },
   { key: 'pflege', path: '/kaschmir-pflege-waschen/', nav: 'Kaschmir waschen & Pflege', data: read('pflege'), type: 'Kaschmir-Pflegeberatung', areaAllDe: true },
 ];
 

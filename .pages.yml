@@ -325,6 +325,43 @@ content:
       - { name: cta_title, label: Kasten unten – Überschrift, type: string }
       - { name: cta_text, label: Kasten unten – Text, type: text }
 
+  - name: vicolo-fiorito
+    label: Seite „Vicolo Fiorito“
+    type: file
+    path: content/vicolo-fiorito.json
+    format: json
+    fields:
+      - { name: meta_title, label: Titel in Google, type: string }
+      - { name: meta_description, label: Beschreibung in Google, type: text }
+      - { name: eyebrow, label: Kleine Zeile über der Überschrift, type: string }
+      - { name: h1, label: Überschrift, type: string }
+      - { name: intro, label: Einleitungstext, type: text }
+      - { name: image, label: Bild oben, type: image }
+      - { name: image_alt, label: Bildbeschreibung, type: string }
+      - name: facts
+        label: Auf einen Blick
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Bezeichnung, type: string }
+          - { name: value, label: Wert, type: string }
+      - name: sections
+        label: Textabschnitte
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: Überschrift, type: string }
+          - { name: text, label: Text (Leerzeile = neuer Absatz), type: text }
+      - name: faq
+        label: Häufige Fragen
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Frage, type: string }
+          - { name: a, label: Antwort, type: text }
+      - { name: cta_title, label: Kasten unten – Überschrift, type: string }
+      - { name: cta_text, label: Kasten unten – Text, type: text }
+
   - name: pflege
     label: Seite „Kaschmir waschen & Pflege“
     type: file
