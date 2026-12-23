@@ -24,7 +24,9 @@ const read = (n) => merge(readJson(`content/_standard/${n}.json`), readJson(`con
 const esc = (s = '') =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const lines = (s = '') => esc(s).split('\n').join('<br>');
-const paras = (s = '') => String(s).split(/\n{2,}/).map((p) => `<p>${lines(p)}</p>`).join('\n');
+// Interne Links in Texten: [Linktext](/zielseite/)
+const links = (html) => html.replace(/\[([^\]]+)\]\((\/[a-z0-9\/-]*)\)/g, '<a class="inline-link" href="$2">$1</a>');
+const paras = (s = '') => String(s).split(/\n{2,}/).map((p) => `<p>${links(lines(p))}</p>`).join('\n');
 const abs = (u) => (u.startsWith('http') ? u : ORIGIN + u);
 
 const site = read('site');
@@ -45,6 +47,7 @@ const SERVICES_PRIMARY = [
 ];
 
 const SERVICES_MORE = [
+  { key: 'grosse', path: '/kaschmir-grosse-groessen/', nav: 'Große Größen & Curvy', data: read('grosse-groessen'), type: 'Kaschmirbekleidung in großen Größen, auch nach Maß', areaAllDe: false },
   { key: 'strickreparatur', path: '/strickpullover-reparatur-mottenloch/', nav: 'Strickreparatur & Mottenloch-Check', data: read('strickreparatur'), type: 'Strickpullover- und Feinstrick-Reparatur', areaAllDe: true },
   { key: 'cariaggi', path: '/cariaggi-kaschmir/', nav: 'Cariaggi-Kaschmir (Garn & Herkunft)', data: read('cariaggi'), type: 'Italienischer Cariaggi-Kaschmir', areaAllDe: true },
   { key: 'vicolo', path: '/vicolo-fiorito/', nav: 'Vicolo Fiorito (Label)', data: read('vicolo-fiorito'), type: 'Cashmere-Strickmode des Labels Vicolo Fiorito', areaAllDe: false },
@@ -450,6 +453,20 @@ function faqBlock(title, faq) {
 </section>`;
 }
 
+// Vergleichstabelle (optional, Feld "compare")
+function compareBlock(c) {
+  if (!c || !c.rows || !c.rows.length) return '';
+  return `<section class="compare" aria-labelledby="vergleich-titel">
+  <h2 id="vergleich-titel">${esc(c.title)}</h2>
+  <table>
+    <thead><tr><td></td><th scope="col">${esc(c.col_a)}</th><th scope="col">${esc(c.col_b)}</th></tr></thead>
+    <tbody>
+    ${c.rows.map((r) => `<tr><th scope="row">${esc(r.label)}</th><td data-col="${esc(c.col_a)}">${esc(r.a)}</td><td data-col="${esc(c.col_b)}">${esc(r.b)}</td></tr>`).join('\n    ')}
+    </tbody>
+  </table>
+</section>`;
+}
+
 function visitBlock(title, text, image, alt, headingTag = 'h2', lang = 'de') {
   const isEn = lang === 'en';
   return `<section class="visit" id="besuch">
@@ -674,6 +691,7 @@ ${d.steps && d.steps.length ? `<section class="steps">
   ${d.steps.map((st) => `<li>${esc(st.text)}</li>`).join('\n  ')}
   </ol>
 </section>` : ''}
+${compareBlock(d.compare)}
 ${sections}
 ${faqBlock(isEn ? 'Frequently Asked Questions' : 'Häufige Fragen', d.faq)}
 <section class="cta">

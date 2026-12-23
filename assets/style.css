@@ -306,3 +306,28 @@ a:focus-visible,.btn:focus-visible,button:focus-visible{outline:2px solid var(--
 .about-note>div{margin:0 auto}
 .about-note p{font-size:19px}
 @media (max-width:900px){.text-block.with-img.about-block{margin-bottom:56px}}
+
+/* Links im Fließtext */
+.inline-link{color:var(--red);font-weight:600}
+
+/* Vergleichstabelle (Stil analog .facts) */
+.compare{max-width:var(--wrap);margin:0 auto 80px;padding:0 24px}
+.compare h2{font-size:clamp(24px,2.6vw,34px);margin-bottom:24px}
+.compare table{width:100%;border-collapse:collapse;background:#fff;border-top:3px solid var(--red)}
+.compare th,.compare td{padding:16px 24px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.compare thead th{background:var(--paper);color:var(--red);font-weight:600;font-size:19px}
+.compare thead td{background:var(--paper)}
+.compare tbody th{width:22%;font-weight:600}
+.compare tbody td{width:39%}
+@media (max-width:640px){
+  .compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .compare table,.compare tbody,.compare tr,.compare tbody th,.compare tbody td{display:block;width:auto}
+  .compare tr{padding:16px 18px;border-bottom:1px solid var(--line)}
+  .compare tbody th,.compare tbody td{padding:0;border:0}
+  .compare tbody th{color:var(--red);margin-bottom:4px}
+  .compare tbody td::before{content:attr(data-col) ": ";color:var(--soft)}
+}
+
+/* Abstand nach Bild-Abschnitten (Überschrift klebte am Foto darüber) */
+.text-block.with-img + .faq,.text-block.with-img + .text-block:not(.with-img){margin-top:80px}
+@media (max-width:900px){.text-block.with-img{margin-bottom:56px}}
