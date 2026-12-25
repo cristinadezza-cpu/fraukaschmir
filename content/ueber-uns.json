@@ -1,9 +1,9 @@
 {
   "meta_title": "Über uns & Geschichte – Frau Kaschmir Berlin-Schöneberg",
-  "meta_description": "Von einem handgestrickten Pullover zu Frau Kaschmir: Die Geschichte von Cristina Dezza, von Bergamo nach Berlin-Schöneberg – bekannt aus dem Magazin meinKiez.",
+  "meta_description": "Über uns: Frau Kaschmir ist die Kaschmir-Boutique von Cristina Dezza in Berlin-Schöneberg. Die Geschichte seit 2002, das Angebot und die Preise.",
   "eyebrow": "Über uns & Geschichte",
-  "h1": "Die Frau hinter Frau Kaschmir",
-  "intro": "Alles begann mit einem handgestrickten Pullover für den eigenen Sohn. Heute berät Cristina Dezza in Berlin-Schöneberg zu Kaschmir, den sie selbst entwirft, wäscht und bügelt – und sie repariert, was Ihnen ans Herz gewachsen ist.",
+  "h1": "Über uns: die Frau hinter Frau Kaschmir",
+  "intro": "Frau Kaschmir ist die Kaschmir-Boutique von Cristina Dezza in Berlin-Schöneberg. Sie entwirft Pullover, Cardigans und Ponchos selbst, lässt sie in der eigenen Manufaktur in Bergamo stricken, fertigt nach Maß und repariert Kaschmir und edlen Feinstrick. Angefangen hat alles mit einem handgestrickten Pullover für ihren Sohn.",
   "image": "/assets/img/cristina-dezza-puppe-garn-1000.webp",
   "image_alt": "Cristina Dezza von Frau Kaschmir Berlin mit Schaufensterpuppe in Kaschmir und einer Spule gelbem Garn",
   "facts": [
@@ -24,6 +24,33 @@
       "value": "auch im Sommer per Telefon"
     }
   ],
+  "compare": {
+    "title": "Was Sie bei Frau Kaschmir bekommen",
+    "col_a": "Preis",
+    "col_b": "Dauer",
+    "rows": [
+      {
+        "label": "Fertige Stücke, S bis XL",
+        "a": "im Laden oder am Telefon",
+        "b": "sofort zum Mitnehmen"
+      },
+      {
+        "label": "Nach Maß",
+        "a": "Damen ab 295 €, Herren ab 350 €",
+        "b": "etwa vier Wochen"
+      },
+      {
+        "label": "Große Größen nach Maß",
+        "a": "Damen ab 350 €, Herren ab 395 €",
+        "b": "etwa vier Wochen"
+      },
+      {
+        "label": "Reparatur",
+        "a": "meist 5 bis 50 €",
+        "b": "ein bis zwei Wochen, auch per Post"
+      }
+    ]
+  },
   "sections": [
     {
       "heading": "Ein Pullover für den Sohn",

@@ -535,6 +535,7 @@ function ueberUnsPage() {
   ${d.facts.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('\n  ')}
   </dl>
 </section>
+${compareBlock(d.compare)}
 ${sections}
 ${clippingBlock('/assets/img/cristina-dezza-hellblau-pullover-1200.webp', 'Cristina Dezza mit hellblauem Kaschmirpullover, porträtiert im Magazin meinKiez Schöneberg')}
 ${faqBlock(d.faq_title, d.faq)}
