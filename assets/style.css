@@ -331,3 +331,7 @@ a:focus-visible,.btn:focus-visible,button:focus-visible{outline:2px solid var(--
 /* Abstand nach Bild-Abschnitten (Überschrift klebte am Foto darüber) */
 .text-block.with-img + .faq,.text-block.with-img + .text-block:not(.with-img){margin-top:80px}
 @media (max-width:900px){.text-block.with-img{margin-bottom:56px}}
+
+/* Hinweis bei vorübergehender Schließzeit */
+.closure-bar{margin:0;padding:12px 20px;background:var(--red);color:#fff;text-align:center;font-weight:500;line-height:1.45}
+.closure-note{color:var(--red);font-weight:600;max-width:400px}

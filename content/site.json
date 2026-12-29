@@ -15,6 +15,12 @@
     { "days": "Samstag", "time": "11:00 – 17:00 Uhr" },
     { "days": "Sonntag", "time": "geschlossen" }
   ],
+  "closure": {
+    "from": "2026-12-29",
+    "until": "2027-01-04",
+    "text": "Unser Laden ist bis einschließlich 4. Januar geschlossen. Ab Dienstag, 5. Januar, sind wir wieder für Sie da.",
+    "text_en": "Our shop is closed until 4 January. We reopen on Tuesday, 5 January."
+  },
   "instagram": "https://www.instagram.com/frau_kaschmir",
   "facebook": "https://www.facebook.com/frau_kaschmir",
   "footer_follow_title": "Folgen Sie uns",

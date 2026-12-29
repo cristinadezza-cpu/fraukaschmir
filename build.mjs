@@ -102,6 +102,22 @@ function hoursSchema() {
   return out;
 }
 
+// Vorübergehende Schließzeit (content/site.json → closure, Daten JJJJ-MM-TT, "until" = letzter geschlossener Tag).
+// Der Hinweis blendet sich nach "until" (Berliner Zeit) im Browser selbst aus, auch ohne neuen Build.
+const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '');
+const berlinToday = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' });
+const closure = site.closure && isDate(site.closure.from) && isDate(site.closure.until) && site.closure.until >= berlinToday ? site.closure : null;
+function closureNote(lang, cls) {
+  const text = closure && (lang === 'en' ? closure.text_en : closure.text);
+  return text ? `<p class="${cls}" data-closed-until="${closure.until}">${esc(text)}</p>` : '';
+}
+const closureScript = closure
+  ? `<script>(function(){var t=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'});document.querySelectorAll('[data-closed-until]').forEach(function(e){if(t>e.getAttribute('data-closed-until'))e.remove();});})();</script>`
+  : '';
+const closureSchema = closure
+  ? { specialOpeningHoursSpecification: [{ '@type': 'OpeningHoursSpecification', opens: '00:00', closes: '00:00', validFrom: closure.from, validThrough: closure.until }] }
+  : {};
+
 const EN_HOURS = [
   { days: 'Monday – Friday', time: '12:00 – 18:00' },
   { days: 'Saturday', time: '11:00 – 17:00' },
@@ -137,6 +153,7 @@ function baseSchema(lang = 'de') {
       geo: { '@type': 'GeoCoordinates', latitude: 52.4859, longitude: 13.3531 },
       hasMap: site.maps_link,
       openingHoursSpecification: hoursSchema(),
+      ...closureSchema,
       sameAs: [site.instagram, site.facebook].filter(Boolean),
       areaServed: [{ '@type': 'City', name: 'Berlin' }, { '@type': 'Country', name: 'DE' }],
       knowsLanguage: ['de', 'en', 'it'],
@@ -380,6 +397,7 @@ ${ld}
     <button class="burger" type="button" aria-expanded="false" aria-controls="menue"><span class="burger-lines" aria-hidden="true"></span><span class="burger-label">${isEn ? 'Menu' : 'Menü'}</span></button>
   </div>
 </header>
+${closureNote(lang, 'closure-bar')}
 <main id="inhalt">
 ${body}
 </main>
@@ -392,6 +410,7 @@ ${body}
       <h2>${isEn ? 'Visit Boutique' : 'Besuch'}</h2>
       <p>${esc(site.brand)}<br>${esc(site.street)}<br>${esc(site.zip)} ${esc(site.city)}-${esc(site.district)}</p>
       <p class="foot-hours-title">${isEn ? 'Opening Hours (Winter)' : esc(site.hours_title)}</p>
+      ${closureNote(lang, 'closure-note')}
       ${hoursList('hours hours-small', lang)}
     </div>
     <div>
@@ -416,6 +435,7 @@ ${body}
   </div>
   <p class="copy">© ${new Date().getFullYear()} ${esc(isEn ? 'Frau Kaschmir · 100% Italian Cashmere in Berlin since 2002' : site.copyright)}</p>
 </footer>
+${closureScript}
 <script>
 (function(){
   var b=document.querySelector('.burger'),n=document.getElementById('menue');
@@ -475,6 +495,7 @@ function visitBlock(title, text, image, alt, headingTag = 'h2', lang = 'de') {
     ${text ? `<p class="lead">${esc(text)}</p>` : ''}
     <p class="addr"><strong>${esc(site.brand)}</strong><br>${esc(site.street)}<br>${esc(site.zip)} ${esc(site.city)}-${esc(site.district)}</p>
     <p class="hours-title">${isEn ? 'Opening Hours (Winter)' : esc(site.hours_title)}</p>
+    ${closureNote(lang, 'closure-note')}
     ${hoursList('hours', lang)}
     <p class="contact-lines"><a href="tel:${esc(site.phone_link)}">${esc(site.phone_display)}</a><br><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></p>
     <div class="btns">
